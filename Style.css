@@ -1,5 +1,16 @@
 p{
-  margin: 10px;
-  padding: 10px;
   border: 1px solid black;
+}
+
+.block{
+  display: block;
+}
+
+.inline{
+  display: inline;
+}
+
+.inlineblock{
+  display: inline-block;
+  margin-top: 50px;
 }
