@@ -1,0 +1,46 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+  color: rgb(15, 19, 250);
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+a {
+  color: darkgray;
+}
+
+/* o jogo da velha é usado apra se referir a um id*/
+#paragrafo1 {
+  color: blueviolet;
+}
+
+/* o ponto é usado para se referir a uma clase*/
+.negrito {
+  font-weight: bold;
+}
+
+/*usar o simbolo + para irmao adjacente.
+ex: eu quero que todo elemento de <a> que vier logo em seguida de um <p> vai ficar em negrito*/
+p + a {
+  font-weight: bold;
+  color: purple;
+}
+
+/*o sinal "~" é utilizado para um elemento irmao.
+ex: eu quero que todos os links depois de um elemento de paragrafo ele deve possuir tais carácterísticas*/
+p ~ a { 
+  font-weight: bold;
+}
+
+/*o sinal de ">" e utiluzado para um elemento filho.
+ex:todos os <a> que forem filhos do elemento <p> ou seja,que estiverem dentro de um <p>, vão ter tais carácterísticas*/
+p > a { 
+  color: cadetblue;
+}
+
+/*o ":hover" vao ter as carácterísticas que eu escolher, mas só quando eu passar o mouse por cima*/
+a:hover{
+    color: yellow;
+}
