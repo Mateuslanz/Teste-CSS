@@ -1,16 +1,19 @@
-p{
-  border: 1px solid black;
+.display-block{
+display: block;
+height: 200px;
+background-color: aqua;
+border: 2px solid blue;
 }
 
-.block{
-  display: block;
+.display-inline{
+display: inline;
+background-color: lightgreen;
+border: 1px solid green;
 }
 
-.inline{
-  display: inline;
-}
-
-.inlineblock{
-  display: inline-block;
-  margin-top: 50px;
+.display-inline-block{ 
+display: inline-block;
+background-color: orange;
+border: 2px solid orangered;
+margin-top: 20px;
 }
